@@ -1,0 +1,48 @@
+
+{
+    "P0300": {
+        "description": "Random or Multiple Cylinder Misfire Detected",
+        "causes": [
+            "Worn spark plugs",
+            "Faulty ignition coils",
+            "Fuel delivery problems",
+            "Air intake leaks"
+        ],
+        "inspection": [
+            "Inspect spark plugs",
+            "Check ignition coils",
+            "Inspect fuel delivery system",
+            "Check for intake leaks"
+        ]
+    },
+    "P0301": {
+        "description": "Cylinder 1 Misfire Detected",
+        "causes": [
+            "Worn spark plug",
+            "Faulty ignition coil",
+            "Faulty fuel injector",
+            "Low cylinder compression"
+        ],
+        "inspection": [
+            "Inspect cylinder 1 spark plug",
+            "Check ignition coil",
+            "Inspect fuel injector",
+            "Perform compression test if necessary"
+        ]
+    },
+    "P0171": {
+        "description": "System Too Lean - Bank 1",
+        "causes": [
+            "Intake air leak",
+            "Low fuel pressure",
+            "Faulty airflow sensor",
+            "Exhaust leak near oxygen sensor"
+        ],
+        "inspection": [
+            "Inspect intake hoses",
+            "Check fuel pressure",
+            "Inspect airflow sensor readings",
+            "Check exhaust system"
+        ]
+    }
+}
